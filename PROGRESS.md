@@ -5,3 +5,4 @@
 2012-01-03: still going. 10x engineer status: maintained. (day 3)
 2012-01-04: still going. 10x engineer status: maintained. (day 4)
 2012-01-05: still going. 10x engineer status: maintained. (day 5)
+2012-01-06: still going. 10x engineer status: maintained. (day 6)
