@@ -17,3 +17,4 @@
 2012-01-15: still going. 10x engineer status: maintained. (day 15)
 2012-01-16: still going. 10x engineer status: maintained. (day 16)
 2012-01-17: still going. 10x engineer status: maintained. (day 17)
+2012-01-18: still going. 10x engineer status: maintained. (day 18)
