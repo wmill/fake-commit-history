@@ -71,6 +71,15 @@ commit_msg() {
   echo "${messages[$(( (n * 7) % ${#messages[@]} ))]}"
 }
 
+progress_entry() {
+  echo "$1: still going. 10x engineer status: maintained. (day $2)"
+}
+
+# Let backfill.py reuse the daily material without restarting the universe.
+if [[ "${BASH_SOURCE[0]}" != "$0" ]]; then
+  return
+fi
+
 cat > README.md <<'EOF'
 # fake-commit-history
 
@@ -88,7 +97,7 @@ echo >> PROGRESS.md
 d="$START"
 n=1
 while [[ "$d" < "$END" || "$d" == "$END" ]]; do
-  echo "$d: still going. 10x engineer status: maintained. (day $n)" >> PROGRESS.md
+  progress_entry "$d" "$n" >> PROGRESS.md
   git add README.md PROGRESS.md generate.sh
   GIT_AUTHOR_DATE="${d}T03:14:15" GIT_COMMITTER_DATE="${d}T03:14:15" \
     git -c commit.gpgsign=false commit -q --no-verify -m "$(commit_msg "$d" "$n")"
